@@ -27,6 +27,7 @@ We proudly serve property owners in [South Carolina](https://obsidianrockventure
 #1 Your Property’s Parcel Number
 A parcel number is a unique identifier for your property, assigned by a county, city, or township office. It’s essential for clearly identifying the land you want to sell and is used by agents, title companies, lawyers, county officials, and buyers.
 
+
 Parcel numbers may also be referred to as:
 Tax Map IDs
 APN (Assessor’s Parcel Number)
